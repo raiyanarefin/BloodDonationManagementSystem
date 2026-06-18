@@ -1,0 +1,407 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\Patient1.SLN\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FA5DCE84-0849-4222-8F49-5BAD8D299B91}|Patient1\\Patient1.csproj|C:\\Users\\User\\source\\repos\\Patient1.SLN\\patient1\\checkhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FA5DCE84-0849-4222-8F49-5BAD8D299B91}|Patient1\\Patient1.csproj|solutionrelative:patient1\\checkhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA5DCE84-0849-4222-8F49-5BAD8D299B91}|Patient1\\Patient1.csproj|C:\\Users\\User\\source\\repos\\Patient1.SLN\\patient1\\checkblood.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FA5DCE84-0849-4222-8F49-5BAD8D299B91}|Patient1\\Patient1.csproj|solutionrelative:patient1\\checkblood.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA5DCE84-0849-4222-8F49-5BAD8D299B91}|Patient1\\Patient1.csproj|C:\\Users\\User\\source\\repos\\Patient1.SLN\\patient1\\deleteprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA5DCE84-0849-4222-8F49-5BAD8D299B91}|Patient1\\Patient1.csproj|solutionrelative:patient1\\deleteprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA5DCE84-0849-4222-8F49-5BAD8D299B91}|Patient1\\Patient1.csproj|c:\\users\\user\\source\\repos\\patient1.sln\\patient1\\deleteprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FA5DCE84-0849-4222-8F49-5BAD8D299B91}|Patient1\\Patient1.csproj|solutionrelative:patient1\\deleteprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA5DCE84-0849-4222-8F49-5BAD8D299B91}|Patient1\\Patient1.csproj|C:\\Users\\User\\source\\repos\\Patient1.SLN\\patient1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA5DCE84-0849-4222-8F49-5BAD8D299B91}|Patient1\\Patient1.csproj|solutionrelative:patient1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA5DCE84-0849-4222-8F49-5BAD8D299B91}|Patient1\\Patient1.csproj|C:\\Users\\User\\source\\repos\\Patient1.SLN\\patient1\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA5DCE84-0849-4222-8F49-5BAD8D299B91}|Patient1\\Patient1.csproj|solutionrelative:patient1\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA5DCE84-0849-4222-8F49-5BAD8D299B91}|Patient1\\Patient1.csproj|C:\\Users\\User\\source\\repos\\Patient1.SLN\\patient1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FA5DCE84-0849-4222-8F49-5BAD8D299B91}|Patient1\\Patient1.csproj|solutionrelative:patient1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA5DCE84-0849-4222-8F49-5BAD8D299B91}|Patient1\\Patient1.csproj|C:\\Users\\User\\source\\repos\\Patient1.SLN\\patient1\\viewprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FA5DCE84-0849-4222-8F49-5BAD8D299B91}|Patient1\\Patient1.csproj|solutionrelative:patient1\\viewprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA5DCE84-0849-4222-8F49-5BAD8D299B91}|Patient1\\Patient1.csproj|C:\\Users\\User\\source\\repos\\Patient1.SLN\\patient1\\updateprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FA5DCE84-0849-4222-8F49-5BAD8D299B91}|Patient1\\Patient1.csproj|solutionrelative:patient1\\updateprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA5DCE84-0849-4222-8F49-5BAD8D299B91}|Patient1\\Patient1.csproj|C:\\Users\\User\\source\\repos\\Patient1.SLN\\patient1\\searchdonor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FA5DCE84-0849-4222-8F49-5BAD8D299B91}|Patient1\\Patient1.csproj|solutionrelative:patient1\\searchdonor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA5DCE84-0849-4222-8F49-5BAD8D299B91}|Patient1\\Patient1.csproj|C:\\Users\\User\\source\\repos\\Patient1.SLN\\patient1\\resetpass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA5DCE84-0849-4222-8F49-5BAD8D299B91}|Patient1\\Patient1.csproj|solutionrelative:patient1\\resetpass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA5DCE84-0849-4222-8F49-5BAD8D299B91}|Patient1\\Patient1.csproj|C:\\Users\\User\\source\\repos\\Patient1.SLN\\patient1\\resetpass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FA5DCE84-0849-4222-8F49-5BAD8D299B91}|Patient1\\Patient1.csproj|solutionrelative:patient1\\resetpass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA5DCE84-0849-4222-8F49-5BAD8D299B91}|Patient1\\Patient1.csproj|C:\\Users\\User\\source\\repos\\Patient1.SLN\\patient1\\requestdonor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FA5DCE84-0849-4222-8F49-5BAD8D299B91}|Patient1\\Patient1.csproj|solutionrelative:patient1\\requestdonor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA5DCE84-0849-4222-8F49-5BAD8D299B91}|Patient1\\Patient1.csproj|C:\\Users\\User\\source\\repos\\Patient1.SLN\\patient1\\register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FA5DCE84-0849-4222-8F49-5BAD8D299B91}|Patient1\\Patient1.csproj|solutionrelative:patient1\\register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA5DCE84-0849-4222-8F49-5BAD8D299B91}|Patient1\\Patient1.csproj|C:\\Users\\User\\source\\repos\\Patient1.SLN\\patient1\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FA5DCE84-0849-4222-8F49-5BAD8D299B91}|Patient1\\Patient1.csproj|solutionrelative:patient1\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA5DCE84-0849-4222-8F49-5BAD8D299B91}|Patient1\\Patient1.csproj|C:\\Users\\User\\source\\repos\\Patient1.SLN\\patient1\\checkblood.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA5DCE84-0849-4222-8F49-5BAD8D299B91}|Patient1\\Patient1.csproj|solutionrelative:patient1\\checkblood.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA5DCE84-0849-4222-8F49-5BAD8D299B91}|Patient1\\Patient1.csproj|C:\\Users\\User\\source\\repos\\Patient1.SLN\\patient1\\viewprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA5DCE84-0849-4222-8F49-5BAD8D299B91}|Patient1\\Patient1.csproj|solutionrelative:patient1\\viewprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA5DCE84-0849-4222-8F49-5BAD8D299B91}|Patient1\\Patient1.csproj|C:\\Users\\User\\source\\repos\\Patient1.SLN\\patient1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA5DCE84-0849-4222-8F49-5BAD8D299B91}|Patient1\\Patient1.csproj|solutionrelative:patient1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA5DCE84-0849-4222-8F49-5BAD8D299B91}|Patient1\\Patient1.csproj|C:\\Users\\User\\source\\repos\\Patient1.SLN\\patient1\\searchdonor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA5DCE84-0849-4222-8F49-5BAD8D299B91}|Patient1\\Patient1.csproj|solutionrelative:patient1\\searchdonor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA5DCE84-0849-4222-8F49-5BAD8D299B91}|Patient1\\Patient1.csproj|C:\\Users\\User\\source\\repos\\Patient1.SLN\\patient1\\checkhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA5DCE84-0849-4222-8F49-5BAD8D299B91}|Patient1\\Patient1.csproj|solutionrelative:patient1\\checkhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA5DCE84-0849-4222-8F49-5BAD8D299B91}|Patient1\\Patient1.csproj|C:\\Users\\User\\source\\repos\\Patient1.SLN\\patient1\\updateprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA5DCE84-0849-4222-8F49-5BAD8D299B91}|Patient1\\Patient1.csproj|solutionrelative:patient1\\updateprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA5DCE84-0849-4222-8F49-5BAD8D299B91}|Patient1\\Patient1.csproj|C:\\Users\\User\\source\\repos\\Patient1.SLN\\patient1\\register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA5DCE84-0849-4222-8F49-5BAD8D299B91}|Patient1\\Patient1.csproj|solutionrelative:patient1\\register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA5DCE84-0849-4222-8F49-5BAD8D299B91}|Patient1\\Patient1.csproj|C:\\Users\\User\\source\\repos\\Patient1.SLN\\patient1\\requestdonor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA5DCE84-0849-4222-8F49-5BAD8D299B91}|Patient1\\Patient1.csproj|solutionrelative:patient1\\requestdonor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA5DCE84-0849-4222-8F49-5BAD8D299B91}|Patient1\\Patient1.csproj|C:\\Users\\User\\source\\repos\\Patient1.SLN\\patient1\\usersas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA5DCE84-0849-4222-8F49-5BAD8D299B91}|Patient1\\Patient1.csproj|solutionrelative:patient1\\usersas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 321,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Patient1.SLN\\Patient1\\Form1.cs",
+              "RelativeDocumentMoniker": "Patient1\\Form1.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Patient1.SLN\\Patient1\\Form1.cs",
+              "RelativeToolTip": "Patient1\\Form1.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAnwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T10:44:00.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Patient1.SLN\\Patient1\\Form1.cs",
+              "RelativeDocumentMoniker": "Patient1\\Form1.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Patient1.SLN\\Patient1\\Form1.cs [Design]",
+              "RelativeToolTip": "Patient1\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T12:34:08.281Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DeleteProfile.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Patient1.SLN\\Patient1\\DeleteProfile.cs",
+              "RelativeDocumentMoniker": "Patient1\\DeleteProfile.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Patient1.SLN\\Patient1\\DeleteProfile.cs",
+              "RelativeToolTip": "Patient1\\DeleteProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T17:13:59.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CheckBlood.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Patient1.SLN\\Patient1\\CheckBlood.cs",
+              "RelativeDocumentMoniker": "Patient1\\CheckBlood.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Patient1.SLN\\Patient1\\CheckBlood.cs [Design]",
+              "RelativeToolTip": "Patient1\\CheckBlood.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T14:51:15.155Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CheckHistory.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Patient1.SLN\\Patient1\\CheckHistory.cs",
+              "RelativeDocumentMoniker": "Patient1\\CheckHistory.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Patient1.SLN\\Patient1\\CheckHistory.cs [Design]",
+              "RelativeToolTip": "Patient1\\CheckHistory.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T08:27:18.844Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DeleteProfile.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Patient1.SLN\\Patient1\\DeleteProfile.cs",
+              "RelativeDocumentMoniker": "Patient1\\DeleteProfile.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Patient1.SLN\\Patient1\\DeleteProfile.cs [Design]",
+              "RelativeToolTip": "Patient1\\DeleteProfile.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T17:10:49.855Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Dashboard.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Patient1.SLN\\Patient1\\Dashboard.cs",
+              "RelativeDocumentMoniker": "Patient1\\Dashboard.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Patient1.SLN\\Patient1\\Dashboard.cs",
+              "RelativeToolTip": "Patient1\\Dashboard.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAlwF0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T15:17:18.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ViewProfile.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Patient1.SLN\\Patient1\\ViewProfile.cs",
+              "RelativeDocumentMoniker": "Patient1\\ViewProfile.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Patient1.SLN\\Patient1\\ViewProfile.cs [Design]",
+              "RelativeToolTip": "Patient1\\ViewProfile.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T15:54:23.443Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UpdateProfile.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Patient1.SLN\\Patient1\\UpdateProfile.cs",
+              "RelativeDocumentMoniker": "Patient1\\UpdateProfile.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Patient1.SLN\\Patient1\\UpdateProfile.cs [Design]",
+              "RelativeToolTip": "Patient1\\UpdateProfile.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T16:36:25.326Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SearchDonor.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Patient1.SLN\\Patient1\\SearchDonor.cs",
+              "RelativeDocumentMoniker": "Patient1\\SearchDonor.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Patient1.SLN\\Patient1\\SearchDonor.cs [Design]",
+              "RelativeToolTip": "Patient1\\SearchDonor.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T14:55:11.384Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ResetPass.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Patient1.SLN\\Patient1\\ResetPass.cs",
+              "RelativeDocumentMoniker": "Patient1\\ResetPass.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Patient1.SLN\\Patient1\\ResetPass.cs",
+              "RelativeToolTip": "Patient1\\ResetPass.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAqwCIAAACPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T12:51:41.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ResetPass.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Patient1.SLN\\Patient1\\ResetPass.cs",
+              "RelativeDocumentMoniker": "Patient1\\ResetPass.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Patient1.SLN\\Patient1\\ResetPass.cs [Design]",
+              "RelativeToolTip": "Patient1\\ResetPass.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T12:48:30.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RequestDonor.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Patient1.SLN\\Patient1\\RequestDonor.cs",
+              "RelativeDocumentMoniker": "Patient1\\RequestDonor.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Patient1.SLN\\Patient1\\RequestDonor.cs [Design]",
+              "RelativeToolTip": "Patient1\\RequestDonor.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T17:19:09.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Register.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Patient1.SLN\\Patient1\\Register.cs",
+              "RelativeDocumentMoniker": "Patient1\\Register.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Patient1.SLN\\Patient1\\Register.cs [Design]",
+              "RelativeToolTip": "Patient1\\Register.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T13:42:56.562Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Dashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Patient1.SLN\\Patient1\\Dashboard.cs",
+              "RelativeDocumentMoniker": "Patient1\\Dashboard.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Patient1.SLN\\Patient1\\Dashboard.cs [Design]",
+              "RelativeToolTip": "Patient1\\Dashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T16:14:40.182Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CheckBlood.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Patient1.SLN\\Patient1\\CheckBlood.cs",
+              "RelativeDocumentMoniker": "Patient1\\CheckBlood.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Patient1.SLN\\Patient1\\CheckBlood.cs",
+              "RelativeToolTip": "Patient1\\CheckBlood.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T14:56:53.825Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ViewProfile.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Patient1.SLN\\Patient1\\ViewProfile.cs",
+              "RelativeDocumentMoniker": "Patient1\\ViewProfile.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Patient1.SLN\\Patient1\\ViewProfile.cs",
+              "RelativeToolTip": "Patient1\\ViewProfile.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAkwCYAAACPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T16:12:37.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Patient1.SLN\\Patient1\\Program.cs",
+              "RelativeDocumentMoniker": "Patient1\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Patient1.SLN\\Patient1\\Program.cs",
+              "RelativeToolTip": "Patient1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T15:23:33.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "SearchDonor.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Patient1.SLN\\Patient1\\SearchDonor.cs",
+              "RelativeDocumentMoniker": "Patient1\\SearchDonor.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Patient1.SLN\\Patient1\\SearchDonor.cs",
+              "RelativeToolTip": "Patient1\\SearchDonor.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAMwCMAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T07:37:41.404Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CheckHistory.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Patient1.SLN\\Patient1\\CheckHistory.cs",
+              "RelativeDocumentMoniker": "Patient1\\CheckHistory.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Patient1.SLN\\Patient1\\CheckHistory.cs",
+              "RelativeToolTip": "Patient1\\CheckHistory.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAtwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T08:27:37.611Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "UpdateProfile.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Patient1.SLN\\Patient1\\UpdateProfile.cs",
+              "RelativeDocumentMoniker": "Patient1\\UpdateProfile.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Patient1.SLN\\Patient1\\UpdateProfile.cs",
+              "RelativeToolTip": "Patient1\\UpdateProfile.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwCMAAACOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T16:41:27.699Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Register.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Patient1.SLN\\Patient1\\Register.cs",
+              "RelativeDocumentMoniker": "Patient1\\Register.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Patient1.SLN\\Patient1\\Register.cs",
+              "RelativeToolTip": "Patient1\\Register.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAD4vx8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T15:04:52.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "RequestDonor.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Patient1.SLN\\Patient1\\RequestDonor.cs",
+              "RelativeDocumentMoniker": "Patient1\\RequestDonor.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Patient1.SLN\\Patient1\\RequestDonor.cs",
+              "RelativeToolTip": "Patient1\\RequestDonor.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAtwCAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T17:24:14.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "UserSas.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Patient1.SLN\\Patient1\\UserSas.cs",
+              "RelativeDocumentMoniker": "Patient1\\UserSas.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Patient1.SLN\\Patient1\\UserSas.cs",
+              "RelativeToolTip": "Patient1\\UserSas.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T19:49:15.98Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

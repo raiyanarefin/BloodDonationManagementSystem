@@ -1,0 +1,42 @@
+C:\Users\Admin\OneDrive - American International University-Bangladesh\stuff(blood donation management system)\bin\Debug\stuff(blood donation management system).exe.config
+C:\Users\Admin\OneDrive - American International University-Bangladesh\stuff(blood donation management system)\bin\Debug\stuff(blood donation management system).exe
+C:\Users\Admin\OneDrive - American International University-Bangladesh\stuff(blood donation management system)\bin\Debug\stuff(blood donation management system).pdb
+C:\Users\Admin\OneDrive - American International University-Bangladesh\stuff(blood donation management system)\bin\Debug\System.Data.SqlClient.dll
+C:\Users\Admin\OneDrive - American International University-Bangladesh\stuff(blood donation management system)\bin\Debug\System.Data.SqlClient.xml
+C:\Users\Admin\OneDrive - American International University-Bangladesh\stuff(blood donation management system)\obj\Debug\stuff(blood donation management system).csproj.AssemblyReference.cache
+C:\Users\Admin\OneDrive - American International University-Bangladesh\stuff(blood donation management system)\obj\Debug\stuff_blood_donation_management_system_.Login.resources
+C:\Users\Admin\OneDrive - American International University-Bangladesh\stuff(blood donation management system)\obj\Debug\stuff_blood_donation_management_system_.Properties.Resources.resources
+C:\Users\Admin\OneDrive - American International University-Bangladesh\stuff(blood donation management system)\obj\Debug\stuff(blood donation management system).csproj.GenerateResource.cache
+C:\Users\Admin\OneDrive - American International University-Bangladesh\stuff(blood donation management system)\obj\Debug\stuff(blood donation management system).csproj.CoreCompileInputs.cache
+C:\Users\Admin\OneDrive - American International University-Bangladesh\stuff(blood donation management system)\obj\Debug\stuff(bl.96D7D022.Up2Date
+C:\Users\Admin\OneDrive - American International University-Bangladesh\stuff(blood donation management system)\obj\Debug\stuff(blood donation management system).exe
+C:\Users\Admin\OneDrive - American International University-Bangladesh\stuff(blood donation management system)\obj\Debug\stuff(blood donation management system).pdb
+C:\Users\Admin\OneDrive - American International University-Bangladesh\stuff(blood donation management system)\obj\Debug\stuff_blood_donation_management_system_.Dashboard.resources
+C:\Users\Admin\OneDrive - American International University-Bangladesh\stuff(blood donation management system)\obj\Debug\stuff_blood_donation_management_system_.DonorManagement.resources
+C:\Users\Admin\OneDrive - American International University-Bangladesh\stuff(blood donation management system)\obj\Debug\stuff_blood_donation_management_system_.BloodStock.resources
+C:\Users\Admin\OneDrive - American International University-Bangladesh\stuff(blood donation management system)\obj\Debug\stuff_blood_donation_management_system_.Register.resources
+C:\Users\Admin\OneDrive - American International University-Bangladesh\stuff(blood donation management system)\obj\Debug\stuff_blood_donation_management_system_.Donation.resources
+C:\Users\Admin\OneDrive - American International University-Bangladesh\stuff(blood donation management system)\obj\Debug\stuff_blood_donation_management_system_.Appointment.resources
+C:\Users\Admin\OneDrive - American International University-Bangladesh\stuff(blood donation management system)\obj\Debug\stuff_blood_donation_management_system_.BloodRequest.resources
+C:\Users\Admin\OneDrive - American International University-Bangladesh\stuff(blood donation management system)\obj\Debug\stuff_blood_donation_management_system_.Reports.resources
+C:\Users\TITO\Desktop\stuff(blood donation management system)\bin\Debug\stuff(blood donation management system).exe.config
+C:\Users\TITO\Desktop\stuff(blood donation management system)\bin\Debug\stuff(blood donation management system).exe
+C:\Users\TITO\Desktop\stuff(blood donation management system)\bin\Debug\stuff(blood donation management system).pdb
+C:\Users\TITO\Desktop\stuff(blood donation management system)\bin\Debug\System.Data.SqlClient.dll
+C:\Users\TITO\Desktop\stuff(blood donation management system)\bin\Debug\System.Data.SqlClient.xml
+C:\Users\TITO\Desktop\stuff(blood donation management system)\obj\Debug\stuff(blood donation management system).csproj.AssemblyReference.cache
+C:\Users\TITO\Desktop\stuff(blood donation management system)\obj\Debug\stuff_blood_donation_management_system_.Appointment.resources
+C:\Users\TITO\Desktop\stuff(blood donation management system)\obj\Debug\stuff_blood_donation_management_system_.BloodRequest.resources
+C:\Users\TITO\Desktop\stuff(blood donation management system)\obj\Debug\stuff_blood_donation_management_system_.BloodStock.resources
+C:\Users\TITO\Desktop\stuff(blood donation management system)\obj\Debug\stuff_blood_donation_management_system_.Dashboard.resources
+C:\Users\TITO\Desktop\stuff(blood donation management system)\obj\Debug\stuff_blood_donation_management_system_.Donation.resources
+C:\Users\TITO\Desktop\stuff(blood donation management system)\obj\Debug\stuff_blood_donation_management_system_.DonorManagement.resources
+C:\Users\TITO\Desktop\stuff(blood donation management system)\obj\Debug\stuff_blood_donation_management_system_.Login.resources
+C:\Users\TITO\Desktop\stuff(blood donation management system)\obj\Debug\stuff_blood_donation_management_system_.Properties.Resources.resources
+C:\Users\TITO\Desktop\stuff(blood donation management system)\obj\Debug\stuff_blood_donation_management_system_.Register.resources
+C:\Users\TITO\Desktop\stuff(blood donation management system)\obj\Debug\stuff_blood_donation_management_system_.Reports.resources
+C:\Users\TITO\Desktop\stuff(blood donation management system)\obj\Debug\stuff(blood donation management system).csproj.GenerateResource.cache
+C:\Users\TITO\Desktop\stuff(blood donation management system)\obj\Debug\stuff(blood donation management system).csproj.CoreCompileInputs.cache
+C:\Users\TITO\Desktop\stuff(blood donation management system)\obj\Debug\stuff(bl.96D7D022.Up2Date
+C:\Users\TITO\Desktop\stuff(blood donation management system)\obj\Debug\stuff(blood donation management system).exe
+C:\Users\TITO\Desktop\stuff(blood donation management system)\obj\Debug\stuff(blood donation management system).pdb

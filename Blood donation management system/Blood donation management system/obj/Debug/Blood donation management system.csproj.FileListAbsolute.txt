@@ -1,0 +1,38 @@
+C:\project\Project110\Blood donation management system\Blood donation management system\bin\Debug\Blood donation management system.exe.config
+C:\project\Project110\Blood donation management system\Blood donation management system\bin\Debug\Blood donation management system.exe
+C:\project\Project110\Blood donation management system\Blood donation management system\bin\Debug\Blood donation management system.pdb
+C:\project\Project110\Blood donation management system\Blood donation management system\obj\Debug\Blood donation management system.csproj.AssemblyReference.cache
+C:\project\Project110\Blood donation management system\Blood donation management system\obj\Debug\Blood_donation_management_system.loginform1.resources
+C:\project\Project110\Blood donation management system\Blood donation management system\obj\Debug\Blood_donation_management_system.Properties.Resources.resources
+C:\project\Project110\Blood donation management system\Blood donation management system\obj\Debug\Blood donation management system.csproj.GenerateResource.cache
+C:\project\Project110\Blood donation management system\Blood donation management system\obj\Debug\Blood donation management system.csproj.CoreCompileInputs.cache
+C:\project\Project110\Blood donation management system\Blood donation management system\obj\Debug\Blood donation management system.exe
+C:\project\Project110\Blood donation management system\Blood donation management system\obj\Debug\Blood donation management system.pdb
+C:\project\Project110\Blood donation management system\Blood donation management system\obj\Debug\Blood_donation_management_system.dashboard.resources
+C:\project\Project110\Blood donation management system\Blood donation management system\obj\Debug\Blood_donation_management_system.adddonor.resources
+C:\project\Project110\Blood donation management system\Blood donation management system\obj\Debug\Blood_donation_management_system.updatedonor.resources
+C:\project\Project110\Blood donation management system\Blood donation management system\obj\Debug\Blood_donation_management_system.alldonordetails.resources
+C:\project\Project110\Blood donation management system\Blood donation management system\obj\Debug\Blood_donation_management_system.searchblooddonor.resources
+C:\project\Project110\Blood donation management system\Blood donation management system\obj\Debug\Blood_donation_management_system.stockdonate.resources
+C:\project\Project110\Blood donation management system\Blood donation management system\obj\Debug\Blood_donation_management_system.stockremove.resources
+C:\project\Project110\Blood donation management system\Blood donation management system\obj\Debug\Blood_donation_management_system.stockdetails.resources
+C:\project\Project110\Blood donation management system\Blood donation management system\obj\Debug\Blood_donation_management_system.deletedonor.resources
+C:\Users\TITO\Desktop\Blood donation management system\Blood donation management system\obj\Debug\Blood donation management system.csproj.AssemblyReference.cache
+C:\Users\TITO\Desktop\Blood donation management system\Blood donation management system\obj\Debug\Blood donation management system.exe
+C:\Users\TITO\Desktop\Blood donation management system\Blood donation management system\obj\Debug\Blood donation management system.pdb
+C:\Users\TITO\Desktop\Blood donation management system\Blood donation management system\bin\Debug\Blood donation management system.exe.config
+C:\Users\TITO\Desktop\Blood donation management system\Blood donation management system\bin\Debug\Blood donation management system.exe
+C:\Users\TITO\Desktop\Blood donation management system\Blood donation management system\bin\Debug\Blood donation management system.pdb
+C:\Users\TITO\Desktop\Blood donation management system\Blood donation management system\obj\Debug\Blood_donation_management_system.adddonor.resources
+C:\Users\TITO\Desktop\Blood donation management system\Blood donation management system\obj\Debug\Blood_donation_management_system.alldonordetails.resources
+C:\Users\TITO\Desktop\Blood donation management system\Blood donation management system\obj\Debug\Blood_donation_management_system.dashboard.resources
+C:\Users\TITO\Desktop\Blood donation management system\Blood donation management system\obj\Debug\Blood_donation_management_system.deletedonor.resources
+C:\Users\TITO\Desktop\Blood donation management system\Blood donation management system\obj\Debug\Blood_donation_management_system.loginform1.resources
+C:\Users\TITO\Desktop\Blood donation management system\Blood donation management system\obj\Debug\Blood_donation_management_system.Properties.Resources.resources
+C:\Users\TITO\Desktop\Blood donation management system\Blood donation management system\obj\Debug\Blood_donation_management_system.searchblooddonor.resources
+C:\Users\TITO\Desktop\Blood donation management system\Blood donation management system\obj\Debug\Blood_donation_management_system.stockdetails.resources
+C:\Users\TITO\Desktop\Blood donation management system\Blood donation management system\obj\Debug\Blood_donation_management_system.stockdonate.resources
+C:\Users\TITO\Desktop\Blood donation management system\Blood donation management system\obj\Debug\Blood_donation_management_system.stockremove.resources
+C:\Users\TITO\Desktop\Blood donation management system\Blood donation management system\obj\Debug\Blood_donation_management_system.updatedonor.resources
+C:\Users\TITO\Desktop\Blood donation management system\Blood donation management system\obj\Debug\Blood donation management system.csproj.GenerateResource.cache
+C:\Users\TITO\Desktop\Blood donation management system\Blood donation management system\obj\Debug\Blood donation management system.csproj.CoreCompileInputs.cache

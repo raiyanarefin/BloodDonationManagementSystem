@@ -1,0 +1,135 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\OneDrive - American International University-Bangladesh\\stuff(blood donation management system)\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{90501EF9-586E-4C9D-ACE9-62971527A59B}|stuff(blood donation management system).csproj|c:\\users\\admin\\onedrive - american international university-bangladesh\\stuff(blood donation management system)\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{90501EF9-586E-4C9D-ACE9-62971527A59B}|stuff(blood donation management system).csproj|solutionrelative:login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90501EF9-586E-4C9D-ACE9-62971527A59B}|stuff(blood donation management system).csproj|c:\\users\\admin\\onedrive - american international university-bangladesh\\stuff(blood donation management system)\\donation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90501EF9-586E-4C9D-ACE9-62971527A59B}|stuff(blood donation management system).csproj|solutionrelative:donation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90501EF9-586E-4C9D-ACE9-62971527A59B}|stuff(blood donation management system).csproj|c:\\users\\admin\\onedrive - american international university-bangladesh\\stuff(blood donation management system)\\donation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{90501EF9-586E-4C9D-ACE9-62971527A59B}|stuff(blood donation management system).csproj|solutionrelative:donation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90501EF9-586E-4C9D-ACE9-62971527A59B}|stuff(blood donation management system).csproj|c:\\users\\admin\\onedrive - american international university-bangladesh\\stuff(blood donation management system)\\donormanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{90501EF9-586E-4C9D-ACE9-62971527A59B}|stuff(blood donation management system).csproj|solutionrelative:donormanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90501EF9-586E-4C9D-ACE9-62971527A59B}|stuff(blood donation management system).csproj|c:\\users\\admin\\onedrive - american international university-bangladesh\\stuff(blood donation management system)\\register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{90501EF9-586E-4C9D-ACE9-62971527A59B}|stuff(blood donation management system).csproj|solutionrelative:register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90501EF9-586E-4C9D-ACE9-62971527A59B}|stuff(blood donation management system).csproj|c:\\users\\admin\\onedrive - american international university-bangladesh\\stuff(blood donation management system)\\reports.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{90501EF9-586E-4C9D-ACE9-62971527A59B}|stuff(blood donation management system).csproj|solutionrelative:reports.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 922,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Donation.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive - American International University-Bangladesh\\stuff(blood donation management system)\\Donation.cs",
+              "RelativeDocumentMoniker": "Donation.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive - American International University-Bangladesh\\stuff(blood donation management system)\\Donation.cs",
+              "RelativeToolTip": "Donation.cs",
+              "ViewState": "AgIAAJwAAAAAAAAAAAAhwLcAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T19:31:21.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Donation.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive - American International University-Bangladesh\\stuff(blood donation management system)\\Donation.cs",
+              "RelativeDocumentMoniker": "Donation.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive - American International University-Bangladesh\\stuff(blood donation management system)\\Donation.cs [Design]",
+              "RelativeToolTip": "Donation.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T19:31:19.309Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DonorManagement.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive - American International University-Bangladesh\\stuff(blood donation management system)\\DonorManagement.cs",
+              "RelativeDocumentMoniker": "DonorManagement.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive - American International University-Bangladesh\\stuff(blood donation management system)\\DonorManagement.cs [Design]",
+              "RelativeToolTip": "DonorManagement.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T19:31:18.214Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Login.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive - American International University-Bangladesh\\stuff(blood donation management system)\\Login.cs",
+              "RelativeDocumentMoniker": "Login.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive - American International University-Bangladesh\\stuff(blood donation management system)\\Login.cs [Design]",
+              "RelativeToolTip": "Login.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T19:31:16.657Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Register.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive - American International University-Bangladesh\\stuff(blood donation management system)\\Register.cs",
+              "RelativeDocumentMoniker": "Register.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive - American International University-Bangladesh\\stuff(blood donation management system)\\Register.cs [Design]",
+              "RelativeToolTip": "Register.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T19:31:02.592Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Reports.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive - American International University-Bangladesh\\stuff(blood donation management system)\\Reports.cs",
+              "RelativeDocumentMoniker": "Reports.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive - American International University-Bangladesh\\stuff(blood donation management system)\\Reports.cs [Design]",
+              "RelativeToolTip": "Reports.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T19:31:01.841Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

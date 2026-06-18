@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="../Blood donation management system/Blood donation management system/Blood donation management system.csproj" Id="7f50b7b9-74f7-4749-a950-f68e7d3751ef" />
+  <Project Path="../DonorsltN/Donor/Donor.csproj" Id="003e88b8-146b-45a2-b3ca-d2b5ca4eeb7e" />
+  <Project Path="../Patient1.SLN/Patient1/Patient1.csproj" Id="fa5dce84-0849-4222-8f49-5bad8d299b91" />
+  <Project Path="../stuff(blood donation management system)/stuff(blood donation management system).csproj" Id="90501ef9-586e-4c9d-ace9-62971527a59b" />
+  <Project Path="BloodDS/BloodDS.csproj" Id="17b7f3e9-8747-4a8a-b987-b122c71eb5a1" />
+</Solution>
